@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react'
 import { FaGithub, FaLinkedinIn } from 'react-icons/fa'
-import { HiOutlineMail } from 'react-icons/hi'
+import { HiOutlineMail, HiOutlinePhone } from 'react-icons/hi'
 import { contactActions } from '../../data/portfolio'
+import type { ContactActionId } from '../../types/sections'
 import './OverviewSection.css'
 
 type TypedTextProps = {
@@ -90,8 +91,10 @@ function TypedText({
   )
 }
 
-function getActionIcon(actionId: 'email' | 'linkedin' | 'github') {
+function getActionIcon(actionId: ContactActionId) {
   switch (actionId) {
+    case 'phone':
+      return <HiOutlinePhone aria-hidden="true" />
     case 'email':
       return <HiOutlineMail aria-hidden="true" />
     case 'linkedin':
@@ -140,12 +143,12 @@ export function OverviewSection() {
         <aside className="hero-side" aria-label="Profile highlights">
           <div className="hero-stat">
             <span className="label">
-              <TypedText text="Current role" delay={3.9} duration={0.9} />
+              <TypedText text="Current roles" delay={3.9} duration={0.9} />
             </span>
-            <TypedText as="strong" text="Research Assistant" delay={4.35} duration={1.1} block />
+            <TypedText as="strong" text="Software Engineer at SAP" delay={4.35} duration={1.1} block />
             <TypedText
               as="strong"
-              text="at BC Centre of Disease Control"
+              text="Research Assistant at BCCDC"
               delay={5}
               duration={1.8}
               block
@@ -155,7 +158,7 @@ export function OverviewSection() {
             <span className="label">
               <TypedText text="Focus" delay={5.95} duration={0.7} />
             </span>
-            <TypedText as="strong" text="Modernization" delay={6.35} duration={0.9} block />
+            <TypedText as="strong" text="Enterprise Integrations" delay={6.35} duration={0.9} block />
             <TypedText as="strong" text="Machine Learning" delay={6.85} duration={1.05} block />
             <TypedText
               as="strong"
@@ -170,7 +173,7 @@ export function OverviewSection() {
               <TypedText text="Education" delay={8.4} duration={0.8} />
             </span>
             <TypedText as="strong" text="UBC Computer Science" delay={8.85} duration={1.15} block />
-            <TypedText as="strong" text="4th year" delay={9.5} duration={0.75} block />
+            <TypedText as="strong" text="AI Option · Class of 2028" delay={9.5} duration={0.75} block />
           </div>
         </aside>
       </section>

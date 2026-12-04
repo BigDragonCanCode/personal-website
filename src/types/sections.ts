@@ -21,6 +21,8 @@ export type ExperienceItem = {
 }
 
 export type Project = {
+  href?: string
+  period?: string
   name: string
   type: string
   stack: string
@@ -28,7 +30,7 @@ export type Project = {
   impact: string
 }
 
-export type ContactActionId = 'email' | 'linkedin' | 'github'
+export type ContactActionId = 'email' | 'linkedin' | 'github' | 'phone'
 
 export type ContactAction = {
   id: ContactActionId

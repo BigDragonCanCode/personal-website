@@ -14,10 +14,11 @@ export const sectionLinks: SectionLink[] = [
 ]
 
 export const contactActions: ContactAction[] = [
+  { id: 'phone', label: 'Call 236-885-7777', href: 'tel:+12368857777' },
   {
     id: 'email',
     label: 'Email',
-    href: 'mailto:winifred.wang.2004@gmail.com',
+    href: 'mailto:zwang178@student.ubc.ca',
   },
   {
     id: 'linkedin',
@@ -35,24 +36,35 @@ export const contactActions: ContactAction[] = [
 
 export const experienceItems: ExperienceItem[] = [
   {
-    company: 'BC Centre of Disease Control',
-    role: 'Research Assistant',
-    period: 'May 2026 - Present',
+    company: 'SAP',
+    role: 'Software Engineer',
+    period: 'Sep 2026 - Present',
     points: [
-      'Modernizing project management by building github version control',
-      'Enforcing best practices and clear patterns by setting up branches rulesets and CI checks.',
-      'Deploying application on internal and public servers for clients meetings',
-      'Automating daily data fetch from Google Earth Engine with Python scripts and cron jobs.',
+      'Developing X.509 certificate-based authentication with automated allowlist validation to replace client-secret authentication and remove the need for manual client-secret rotation by administrators.',
+      'Engineered full-stack features for SAP Concur App Center using TypeScript and React, coordinating changes across 6 interdependent frontend and backend repositories to support enterprise integrations.',
+      'Implemented and troubleshot OAuth 2.0 authentication and authorization flows for client-facing integrations.',
+      'Supported containerized application deployments on AWS ECS/EKS and data persistence using DynamoDB/RDS.',
     ],
   },
   {
-    company: 'IFS Copperleaf',
-    role: 'Software Engineer, Design System Co-op',
+    company: 'BC Centre for Disease Control',
+    role: 'Research Assistant',
+    period: 'May 2026 - Present',
+    points: [
+      'Reduced prediction RMSE by 61% (18 to 7) using Random Forest, leveraging 3,000+ cleaned training records spanning 2016–present to predict phycocyanin and cyanobacteria bloom intensity.',
+      'Engineered 2 automated geospatial data pipelines with Google Earth Engine to retrieve and process satellite imagery for cyanobacteria monitoring across 84 lakes in British Columbia.',
+      'Automated daily satellite acquisition monitoring via web scraping, triggering downstream processing and subscriber email notifications.',
+      'Implemented GitHub Actions CI/CD to automate R Shiny dashboard deployments to Posit Connect.',
+    ],
+  },
+  {
+    company: 'IFS',
+    role: 'Software Engineer',
     period: 'Sep 2025 - May 2026',
     points: [
-      'Built reusable Angular and TypeScript components for a production design system.',
-      'Refactored legacy flows to improve performance, maintainability, and safer integration patterns.',
-      'Worked across frontend UI, Prisma-backed data flows, REST APIs, and C# services.',
+      'Developed a reusable Angular and TypeScript UI component library, improving consistency and maintainability across enterprise applications.',
+      'Delivered full-stack features spanning C# REST APIs, Prisma database schema updates, and frontend integration.',
+      'Automated end-to-end testing with Azure DevOps CI/CD, eliminating manual demo validation before customer presentations; resolved flaky visual regression tests to improve test reliability.',
     ],
   },
   {
@@ -60,22 +72,31 @@ export const experienceItems: ExperienceItem[] = [
     role: 'Lead Full-stack Developer',
     period: 'May 2025 - Sep 2025',
     points: [
-      'Led MVP product direction across interface design, schema design, and core workflows.',
-      'Shipped with React, TypeScript, Vite, Tailwind, Vercel, and Railway under tight iteration cycles.',
-      'Turned early user feedback into concrete product and UX decisions.',
+      'Led end-to-end architecture and development of a full-stack MVP, translating requirements from the founding team and 200+ early customers into product features.',
+      'Designed cloud infrastructure using Cloudflare R2, Vercel and Railway, and modeled relational schemas in CockroachDB for distributed SQL data persistence.',
     ],
   },
   {
     company: 'University of British Columbia',
-    role: 'Teaching Assistant, Computer Networking',
+    role: 'Teaching Assistant',
     period: 'Jan 2025 - May 2025',
     points: [
-      'Ran weekly tutorials and office hours covering concepts like TCP/IP, UDP, routing, and VPN etc.',
+      'Delivered weekly tutorials and office hours supporting 100+ students in computer networking, including TCP/IP, UDP and VPNs.',
     ],
   },
 ]
 
 export const projects: Project[] = [
+  {
+    name: 'Image Modifier',
+    href: 'https://github.com/BigDragonCanCode/ImageModifier',
+    period: 'Sep 2023 - Dec 2023',
+    type: 'Image processing',
+    stack: 'C++, GDB, Valgrind',
+    summary:
+      'Implemented a tree-based image representation using spatial partitioning and linked data structures; developed rotation, scaling, flipping and watermarking operations while debugging dynamic memory usage.',
+    impact: 'Spatial data structures and dynamic memory management.',
+  },
   {
     name: 'UBC Course Navigator',
     type: 'Data-heavy student tool',
